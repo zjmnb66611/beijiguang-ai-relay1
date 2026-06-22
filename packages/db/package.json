@@ -24,7 +24,7 @@
     "seed": "node prisma/seed.mjs"
   },
   "dependencies": {
-    "@prisma/client": "6.19.3",
+    "@prisma/client": "7.8.0",
     "bcryptjs": "^2.4.3"
   },
   "devDependencies": {
