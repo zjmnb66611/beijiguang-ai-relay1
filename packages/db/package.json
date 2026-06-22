@@ -1,0 +1,35 @@
+{
+  "name": "@beijiguang/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup ./src/index.ts --format esm --dts",
+    "dev": "tsup ./src/index.ts --format esm --dts --watch",
+    "typecheck": "tsc --noEmit",
+    "generate": "prisma generate",
+    "migrate": "prisma migrate dev",
+    "studio": "prisma studio",
+    "seed": "node prisma/seed.mjs"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.mjs"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3",
+    "bcryptjs": "^2.4.3"
+  },
+  "devDependencies": {
+    "prisma": "6.19.3",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  }
+}

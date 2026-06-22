@@ -1,0 +1,14 @@
+node_modules
+.pnpm-store
+.next
+dist
+.turbo
+.env*
+!.env.example
+.vercel
+coverage
+*.log
+*.tsbuildinfo
+apps/*/.next
+packages/db/prisma/dev.db
+work/

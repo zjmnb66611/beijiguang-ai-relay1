@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { color-scheme: dark; }
+body { margin: 0; background: #070a0e; color: #f5f8f7; font-family: var(--font-geist), ui-sans-serif, system-ui; }
+* { box-sizing: border-box; }
+::selection { background: rgba(52,211,153,.22); }

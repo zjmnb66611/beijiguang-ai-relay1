@@ -1,0 +1,23 @@
+{
+  "name": "beijiguang-platform",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@11.8.0",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "typecheck": "turbo typecheck",
+    "db:generate": "pnpm --filter @beijiguang/db generate",
+    "db:migrate": "pnpm --filter @beijiguang/db migrate",
+    "db:studio": "pnpm --filter @beijiguang/db studio",
+    "test:unit": "pnpm --filter @beijiguang/utils build && pnpm --filter @beijiguang/proxy build && node --test tests/core.test.mjs",
+    "test:integration": "node --test tests/api.integration.test.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "22.19.21",
+    "tsup": "^8.3.5",
+    "turbo": "^2.5.4",
+    "typescript": "^5.5.4"
+  }
+}

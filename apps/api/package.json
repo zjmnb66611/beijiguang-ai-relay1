@@ -1,0 +1,42 @@
+{
+  "name": "@beijiguang/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup ./src/index.ts ./src/worker.ts --format esm --sourcemap",
+    "start": "node dist/index.js",
+    "start:worker": "node dist/worker.js",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@beijiguang/auth": "workspace:*",
+    "@beijiguang/billing": "workspace:*",
+    "@beijiguang/db": "workspace:*",
+    "@beijiguang/proxy": "workspace:*",
+    "@beijiguang/rate-limit": "workspace:*",
+    "@beijiguang/utils": "workspace:*",
+    "bullmq": "^5.34.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-async-errors": "^3.1.1",
+    "helmet": "^8.0.0",
+    "pino": "^9.6.0",
+    "pino-http": "^10.3.0",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.8",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "@types/node": "22.19.21",
+    "tsx": "^4.19.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  }
+}

@@ -1,0 +1,1 @@
+{ "extends": "../../tsconfig.base.json", "compilerOptions": { "baseUrl": ".", "incremental": false }, "include": ["src/**/*.ts", "src/**/*.tsx"] }
